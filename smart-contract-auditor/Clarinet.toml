@@ -1,0 +1,11 @@
+[project]
+name = "smart-contract-auditor"
+authors = []
+description = ""
+telemetry = true
+requirements = []
+analysis = ["check_checker"]
+costs_version = 2
+[contracts.AI-powered]
+path = "contracts/AI-powered.clar"
+depends_on = []
